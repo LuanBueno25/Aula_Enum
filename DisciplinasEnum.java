@@ -1,0 +1,16 @@
+package Aula_Enum;
+
+public enum DisciplinasEnum {
+	LINGUA_PORTUGUESA,
+	BIOLOGIA,
+	MATEMATICA,
+	FISICA,
+	EDUCACAO_FISICA,
+	INGLES,
+	SOCIOLOGIA,
+	ARTES,
+	GEOGRAFIA,
+	FILOSOFIA,
+	HISTORIA
+
+}

@@ -1,0 +1,25 @@
+package Aula_Enum;
+
+public enum NomesEnum {
+	LUAN,
+	HUGO,
+	PIETRO,
+	VICTOR,
+	GABRIEL,
+	JOÃO,
+	ADRIANO,
+	GUILHERME,
+	LUIS,
+	LUISA,
+	KAIQUE,
+	ALLAN,
+	WELLINGTON,
+	EMANUEL,
+	ENZO,
+	RENZO,
+	GUSTAVO,
+	LUCAS,
+	ANTONIO,
+	PEDRO
+
+}

@@ -1,0 +1,6 @@
+package Aula_Enum;
+
+public enum MesEnum {
+	JANEIRO, FEVEREIRO, MARÇO, ABRIL, MAIO, JUNHO, JULHO, AGOSTO, SETEMBRO, OUTUBRO, NOVEMBRO, DEZEMBRO
+
+}

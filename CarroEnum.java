@@ -1,0 +1,6 @@
+package Aula_Enum;
+
+public enum CarroEnum {
+	FERRARI, BMW, MC_LAREN, VOLVO, MERCEDES, CHEVROLET, AUDI, TOYOTA, BUGATTI, TESLA
+
+}
